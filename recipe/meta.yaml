@@ -1,4 +1,4 @@
-{% set version = "1.2.4" %}
+{% set version = "1.2.5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/policytree_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/policytree/policytree_{{ version }}.tar.gz
-  sha256: 21256a2ef7991a81838717cd374d9aab998bf74a537b603a81013b968aa1bcc7
+  sha256: b2ffd2f1191ff53b6d52ec2dcbb7d0a61428fc3f8fcabaaeb62cb4fd0f8ad09e
 
 build:
   number: 0
