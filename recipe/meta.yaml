@@ -3,7 +3,7 @@
 
 package:
   name: r-policytree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2ffd2f1191ff53b6d52ec2dcbb7d0a61428fc3f8fcabaaeb62cb4fd0f8ad09e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
